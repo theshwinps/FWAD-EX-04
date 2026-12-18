@@ -38,7 +38,7 @@ Table.html
 <body>
     <center>
         <img class="lo" src="sec.png" alt="Saveetha logo">
-        <h1 class="name">TIME TABLE - AAKASH M (26001770)</h1>
+        <h1 class="name">TIME TABLE - THESHWIN P S (26005632)</h1>
         <table  border="2">
             <tr class="first">
                 <th>DAY / TIME</th>
